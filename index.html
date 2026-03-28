@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Website</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <div class="profile-header">
+            <img src="images/01.png" alt="foto" id="profileImg">
+
+            <div class="profile-info">
+                <h2>Adhimaz Surya Prasesa</h2>
+                <p class="title">Fresh Graduate | Web Developer | Graphic Design</p>
+
+                <p class="bio">
+                    Halo! Saya seorang lulusan baru yang memiliki ketertarikan bekerja di bidang Multimedia dan Web
+                    Development. Terbiasa menggunakan berbagai aplikasi multimedia seperti Adobe Photoshop, CorelDraw,
+                    dan Visual Studio Code. Disiplin dan mampu bekerja dengan baik dalam tim. Memiliki pengalaman dalam
+                    menyelesaikan projek multimedia dan web development seperti pembuatan website e-learning Usaha
+                    Mandiri Ibu, pembuatan poster acara seni,
+                    pembuatan poster dan stiker untuk usaha Café Ungu.
+                </p>
+
+                <!-- LINKEDIN -->
+                <a href="https://www.linkedin.com/in/adhimaz-surya-a676152a4/" target="_blank" class="btn-linkedin">
+                    🔗 LinkedIn
+                </a>
+
+                <!-- GITHUB -->
+                <a href="https://github.com/Adhimaz" target="_blank" class="btn-linkedin">
+                    🔗 GitHub
+                </a>
+
+                <!-- BEHANCE -->
+                <a href="https://www.behance.net/suryauya2" target="_blank" class="btn-linkedin">
+                    🔗 Behance
+                </a>
+            </div>
+        </div>
+
+        <!-- MENU -->
+        <div class="menu">
+            <div onclick="showContent('biodata')">Biodata</div>
+            <div onclick="showContent('cv')">CV</div>
+            <div onclick="showContent('portofolio')">Portofolio</div>
+        </div>
+
+        <!-- BIODATA -->
+        <div id="biodata" class="content active card">
+            <h3>Biodata</h3>
+            <ul>
+                <li><b>Nama:</b> Adhimaz Surya Prasesa</li>
+                <li><b>TTL:</b> Banyumas, 24 Maret 2003</li>
+                <li><b>Alamat:</b> Patikraja, Banyumas, Jawa Tengah</li>
+                <li><b>Email:</b> adhimazsurya2@gmail.com</li>
+                <li><b>No HP:</b> 0822 5218 0413</li>
+            </ul>
+        </div>
+
+        <!-- CV -->
+        <div id="cv" class="content card">
+            <h3>Curriculum Vitae</h3>
+
+            <button onclick="openCV()" class="btn-cv">
+                👁️ Lihat CV
+            </button>
+
+            <hr>
+
+            <h4>Keahlian/Skill</h4>
+            <p>
+                Soft Skills : Komunikatif, Kerjasama Tim, Manajemen Waktu, Adaptabilitas Baik, Bertanggung Jawab,
+                Komitmen Tinggi
+            </p>
+            <p>
+                Hard Skills : Pemrograman Dasar, Desain Grafis, Web Development, UI/UX Design
+            </p>
+            <p>
+                Software : Microsoft Office, Visual Studio Code, HTML, CSS, JavaScript, CorelDraw, Adobe Photoshop,
+                Adobe Lightroom, CapCut
+            </p>
+            <p>
+                Bahasa : Indonesia
+            </p>
+
+            <h4>Pengalaman Kerja</h4>
+            <p>
+                <b>FEBRUARY 2026 – MARET 2026</b><br>
+                Crew Koordinator Penata Peran Lokal / Film LANDASAN
+            </p>
+            <ul>
+                <li>Bertanggung jawab dalam mendampingi aktor dan aktris di lokasi pada saat produksi film</li>
+                <li>Mengelola aktor dan aktris dalam pembagian callsheet produksi film</li>
+                <li>Mengatur data-data aktor dan aktris saat produksi film, seperti absensi aktor</li>
+            </ul>
+
+            <h4>Pengalaman Organisasi</h4>
+            <p>
+                <b>FEBRUARY 2023 – MARET 2024</b><br>
+                Pengurus Organisasi/ UKM ASSEM Universitas Amikom Purwokerto
+            </p>
+            <ul>
+                <li>Mengelola dan mengoordinasikan program kerja organisasi agar berjalan sesuai rencana</li>
+                <li>Berperan aktif dalam perencanaan, pelaksanaan, dan evaluasi kegiatan organisasi</li>
+                <li>Berpartisipasi dalam kegiatan internal maupun eksternal untuk meningkatkan relasi organisasi</li>
+            </ul>
+
+            <h4>Pendidikan</h4>
+            <ul>
+                <li>2021 - 2026</li>
+                <p> Universitas Amikom Purwokerto / Jurusan Teknologi Informasi (TI)</p>
+                <li>2019 - 2021</li>
+                <p>SMK N 2 Purwokerto / Jurusan Multimedia (MM)</p>
+            </ul>
+        </div>
+
+        <!-- PORTOFOLIO -->
+        <div id="portofolio" class="content">
+            <h3>Portofolio</h3>
+
+            <div class="grid">
+
+                <div class="portfolio-item"
+                    onclick="openPortfolio('Crew Film LANDASAN', 'Terlibat dalam produksi film LANDASAN sebagai Crew Koordinator Penata Peran Lokal yang bertanggung jawab dalam koordinasi aktor dan aktris selama proses produksi. Kegiatan produksi berlangsung sekitar 2 bulan, dimulai dari tahap pra-produksi seperti casting, penyusunan naskah, hingga proses reading. Selanjutnya, produksi lapangan dilaksanakan selama kurang lebih 20 hari shooting di wilayah Purwokerto. Film ini disutradarai oleh Bayu Skak dengan tim produksi dari Skak Studio yang berkolaborasi bersama MD Pictures. Proses produksi lapangan dilaksanakan bertepatan dengan bulan Ramadhan, sehingga membutuhkan koordinasi dan manajemen waktu yang baik antara tim produksi dan para talent.',['images/05.JPG','images/14.JPG','images/15.JPG','images/16.JPG'])">
+                    <img src="images/02.JPG">
+                    <div class="overlay">Crew Film LANDASAN</div>
+                </div>
+
+                <div class="portfolio-item"
+                    onclick="openPortfolio('Projek Skripsi', 'Pengembangan sistem monitoring aktivitas pembelajaran berbasis web pada platform UMI (Usaha Mandiri Ibu). Sistem ini dilengkapi dashboard interaktif untuk memantau progres belajar, mengelola kelas, serta menyajikan data secara real-time. Dibangun menggunakan teknologi Express.js dan React.js untuk menghasilkan aplikasi yang responsif, terstruktur, dan mudah digunakan.',['images/06.PNG','images/19.PNG','images/20.PNG','images/21.PNG','images/22.PNG'],'files/Skripsi.pdf')">
+                    <img src="images/03.jpeg">
+                    <div class="overlay">Projek Skripsi</div>
+                </div>
+
+                <div class="portfolio-item"
+                    onclick="openPortfolio('Projek Mata Kuliah', 'Projek kali ini dari sebuah mata kuliah yang bernama Sistem Terdistribusi. Disini saya membuat Pengembangan sistem informasi manajemen bank sampah berbasis web (SIMBASA) untuk mempermudah pengelolaan data nasabah, transaksi sampah, serta monitoring saldo secara real-time. Sistem ini dilengkapi dengan dashboard interaktif dan fitur multi-level akses (admin & pengguna) untuk meningkatkan efisiensi, transparansi, serta kemudahan dalam pengelolaan bank sampah. Dibangun menggunakan teknologi HTML, CSS, Bootstrap, JavaScript, dan Laravel dengan arsitektur client-server yang terstruktur dan responsif.',['images/07.jpeg','images/23.PNG','images/24.PNG','images/25.PNG','images/26.PNG'],'files/SISTER.pdf')">
+                    <img src="images/04.jpeg">
+                    <div class="overlay">Projek Mata Kuliah</div>
+                </div>
+
+                <div class="portfolio-item"
+                    onclick="openPortfolio('Projek KP', 'Projek kerja praktik ini berfokus pada perancangan desain visual berupa poster dan stiker sebagai media informational signage di Café Ungu. Tujuan utama dari projek ini adalah meningkatkan kesadaran mahasiswa terhadap kebersihan, ketertiban, dan kenyamanan lingkungan melalui pendekatan komunikasi visual yang menarik dan mudah dipahami. Proses pengerjaan meliputi observasi lapangan, pengumpulan data, perancangan desain menggunakan software grafis, hingga implementasi langsung dengan pemasangan media di lokasi strategis. Hasil akhir berupa 25 poster dengan beberapa variasi desain serta 6 stiker edukatif yang ditempatkan di area café untuk menjangkau pengunjung secara efektif. Melalui projek ini, diharapkan tercipta lingkungan café yang lebih bersih, tertib, dan nyaman, sekaligus menjadi kontribusi nyata dalam membangun budaya sadar lingkungan di lingkungan kampus.',['images/08.jpg','images/17.jpg','images/18.jpg'],'files/KP.pdf')">
+                    <img src="images/09.jpg">
+                    <div class="overlay">Projek KP</div>
+                </div>
+
+                <div class="portfolio-item"
+                    onclick="openPortfolio('Buletin ASSEM 22/23', 'Buletin ASSEM Annual 2022/2023 merupakan publikasi tahunan yang mendokumentasikan berbagai kegiatan dan pencapaian UKM ASSEM Universitas Amikom Purwokerto sepanjang tahun 2022/2023. Buletin ini memuat rangkaian acara seperti perayaan Dies Natalis (MISTIK), musyawarah anggota, pameran visual (AVE), pentas tari, kompetisi seni (PEKSIMA & PEKSIMIDA), festival musik (FISMA), hingga pentas produksi teater. Selain sebagai dokumentasi, buletin ini juga bertujuan memperkenalkan aktivitas serta kreativitas anggota dalam bidang seni, sekaligus menjadi media apresiasi dan pengembangan potensi mahasiswa.',['images/10.jpeg','images/27.jpeg','images/28.jpeg','images/29.jpeg'],'files/Buletin Assem22.pdf')">
+                    <img src="images/10.jpeg">
+                    <div class="overlay">Buletin ASSEM 22/23</div>
+                </div>
+
+                <div class="portfolio-item"
+                    onclick="openPortfolio('Panitia JFMI', 'Berpartisipasi sebagai panitia dalam kegiatan JFMI ke-15 yang diselenggarakan dengan tuan rumah  di Purwokerto, lokasi tepatnya di Universitas Muhammadiyah Purwokerto (UMP). Kegiatan ini berlangsung selama 3 hari dengan rangkaian acara yang beragam dan edukatif di bidang fotografi. Hari pertama diisi dengan workshop dan seminar fotografi untuk meningkatkan wawasan serta teknik peserta. Hari kedua dilanjutkan dengan seminar lanjutan dalam skala lebih kecil serta perlombaan fotografi yang mengasah kreativitas dan kemampuan peserta. Pada hari ketiga, kegiatan ditutup dengan agenda kebersamaan berupa city tour mengelilingi Purwokerto bersama seluruh peserta, sebagai bentuk networking dan mempererat hubungan antar peserta.',['images/13.jpeg'])">
+                    <img src="images/12.jpg">
+                    <div class="overlay">JFMI</div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- POPUP FOTO -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+    <!-- MODAL CV -->
+    <div id="cvModal" class="modal">
+        <div class="cv-modal-box">
+
+            <span class="close" onclick="closeCV()">&times;</span>
+
+            <h3>Curriculum Vitae</h3>
+
+            <!-- PDF VIEWER -->
+            <iframe src="files/CV Adhimaz Surya Prasesa.pdf"></iframe>
+
+        </div>
+    </div>
+
+    <!-- MODAL PORTOFOLIO -->
+    <div id="portfolioModal" class="modal">
+        <div class="modal-box">
+
+            <span class="close" onclick="closePortfolio()">&times;</span>
+
+            <!-- GAMBAR -->
+            <div class="slider">
+                <button class="prev">&#10094;</button>
+
+                <div class="slides" id="slidesContainer">
+                    <!-- gambar akan masuk dari JS -->
+                </div>
+
+                <button class="next">&#10095;</button>
+            </div>
+            <div class="dots" id="dotsContainer"></div>
+
+            <!-- JUDUL -->
+            <h3 id="portfolioTitle"></h3>
+
+            <!-- DESKRIPSI -->
+            <p id="portfolioDesc"></p>
+
+            <button id="btnFile" class="btn-cv" onclick="openFile()" style="display:none;">
+                👁️ Lihat File
+            </button>
+
+        </div>
+    </div>
+
+    <!-- MODAL FILE PREVIEW -->
+    <div id="fileModal" class="modal">
+        <div class="cv-modal-box">
+
+            <span class="close" onclick="closeFile()">&times;</span>
+
+            <h3 id="fileTitle"></h3>
+
+            <iframe id="fileViewer"></iframe>
+
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
